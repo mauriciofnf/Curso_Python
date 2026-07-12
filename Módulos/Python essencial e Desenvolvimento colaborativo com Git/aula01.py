@@ -1,0 +1,8 @@
+#IMPRIMINDO UMA SAÍDA DO TIPO STRING
+print('Hello World')
+
+#IMPRIMINDO UMA SAÍDA DE UMA OPERAÇÃO 
+print(7 + 4) 
+
+#CONCATENANDO SAÍDAS
+print('7' + '4')
